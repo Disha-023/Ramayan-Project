@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "name": "Ram",
+    "role": "Prince of Ayodhya",
+    "clan": "Suryavanshi",
+    "image": "ram.jpeg",
+    "description": "Ram is the eldest son of King Dasharatha, the epitome of virtue and dharma.",
+    "detailedInfo": [
+      "Born to King Dasharatha and Queen Kaushalya in Ayodhya.",
+      "Exiled to the forest for 14 years due to Kaikeyi's wish.",
+      "Embodiment of dharma, courage, and devotion.",
+      "Led the Vanara Sena to rescue Sita from Lanka."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sita",
+    "role": "Princess of Mithila",
+    "clan": "Mithila Royalty",
+    "image": "sita.jpeg",
+    "description": "Sita, the devoted wife of Ram, is the incarnation of Goddess Lakshmi.",
+    "detailedInfo": [
+      "Daughter of King Janaka of Mithila.",
+      "Won by Ram in Swayamvar, married to him.",
+      "Exemplifies virtue, loyalty, and patience.",
+      "Abducted by Ravana, later rescued by Ram."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Lakshman",
+    "role": "Prince of Ayodhya",
+    "clan": "Suryavanshi",
+    "image": "lakshman.jpeg",
+    "description": "Lakshman, Ram's loyal brother, accompanies him to the forest exile.",
+    "detailedInfo": [
+      "Son of King Dasharatha and Queen Sumitra.",
+      "Devotedly follows Ram into exile.",
+      "Protects Sita during Ram's absence.",
+      "Exemplifies loyalty and courage."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Bharat",
+    "role": "Prince of Ayodhya",
+    "clan": "Suryavanshi",
+    "image": "bharat.jpeg",
+    "description": "Bharat, devoted to his elder brother Ram, rules Ayodhya temporarily in his stead.",
+    "detailedInfo": [
+      "Son of King Dasharatha and Queen Kaikeyi.",
+      "Refuses to become king, places Ram's sandals on the throne.",
+      "Maintains Ayodhya in Ram's absence.",
+      "Symbol of loyalty and righteousness."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Shatrughna",
+    "role": "Prince of Ayodhya",
+    "clan": "Suryavanshi",
+    "image": "shatrughna.jpeg",
+    "description": "Shatrughna, twin brother of Lakshman, assists in kingdom affairs and battles.",
+    "detailedInfo": [
+      "Son of King Dasharatha and Queen Sumitra.",
+      "Twin of Lakshman, loyal to Ram and Bharat.",
+      "Helps protect Ayodhya and kingdom duties.",
+      "Known for valor and humility."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dasharath",
+    "role": "King of Ayodhya",
+    "clan": "Suryavanshi",
+    "image": "dasharath.jpeg",
+    "description": "Dasharath, the wise and righteous king of Ayodhya, father of Ram.",
+    "detailedInfo": [
+      "Ruler of Ayodhya, embodies dharma and justice.",
+      "Father of Ram, Bharat, Lakshman, and Shatrughna.",
+      "Bound by promise to Kaikeyi, sends Ram into exile.",
+      "Loved by his people and family."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Kaushalya",
+    "role": "Queen Mother",
+    "clan": "Suryavanshi",
+    "image": "kaushalya.jpeg",
+    "description": "Kaushalya, mother of Ram, symbolizes grace, patience, and love.",
+    "detailedInfo": [
+      "Eldest queen of Dasharath, mother of Ram.",
+      "Represents maternal wisdom and virtue.",
+      "Supports Ram even during exile.",
+      "Embodies compassion and dignity."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Kaikeyi",
+    "role": "Queen Mother",
+    "clan": "Suryavanshi",
+    "image": "kaikeyi.jpeg",
+    "description": "Kaikeyi, mother of Bharat, initially demands Ram's exile but has a change of heart later.",
+    "detailedInfo": [
+      "Mother of Bharat, youngest queen of Dasharath.",
+      "Requests Ram's exile under two boons.",
+      "Initially driven by ambition but later repents.",
+      "Supports Bharat in ruling Ayodhya temporarily."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Sumitra",
+    "role": "Queen Mother",
+    "clan": "Suryavanshi",
+    "image": "sumitra.jpeg",
+    "description": "Sumitra, mother of Lakshman and Shatrughna, embodies wisdom and support.",
+    "detailedInfo": [
+      "Mother of Lakshman and Shatrughna.",
+      "Exemplifies calmness and guidance.",
+      "Supports her sons and Ram during exile.",
+      "Wise advisor within the royal family."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Luv",
+    "role": "Son of Ram & Sita",
+    "clan": "Suryavanshi",
+    "image": "luv.jpeg",
+    "description": "Luv, son of Ram and Sita, inherits valor and dharma from his parents.",
+    "detailedInfo": [
+      "Twin son of Ram and Sita, elder twin.",
+      "Exhibits bravery and dharma.",
+      "Learns martial arts and leadership.",
+      "Represents the next generation of Suryavanshi."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kush",
+    "role": "Son of Ram & Sita",
+    "clan": "Suryavanshi",
+    "image": "kush.jpeg",
+    "description": "Kush, twin of Luv, known for courage and devotion.",
+    "detailedInfo": [
+      "Younger twin of Luv.",
+      "Courageous, skilled in archery and strategy.",
+      "Exhibits devotion to parents and dharma.",
+      "Plays role in kingdom defense and teachings."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Hanuman",
+    "role": "Devotee of Ram",
+    "clan": "Vanara Sena",
+    "image": "hanuman.jpeg",
+    "description": "Hanuman, the mighty Vanara, devoted to Ram, embodiment of strength and loyalty.",
+    "detailedInfo": [
+      "Vanara warrior, son of Vayu.",
+      "Devoted servant of Ram and Sita.",
+      "Played crucial role in locating Sita in Lanka.",
+      "Symbol of strength, courage, and devotion."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Sugriva",
+    "role": "King of Kishkindha",
+    "clan": "Vanara Sena",
+    "image": "sugriva.jpeg",
+    "description": "Sugriva, king of Kishkindha, allies with Ram in the search for Sita.",
+    "detailedInfo": [
+      "Brother of Vali, exiled and later restored as king.",
+      "Allies with Ram to defeat Ravana.",
+      "Provides Vanara army for Ram's cause.",
+      "Known for loyalty and strategic mind."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Angada",
+    "role": "Prince of Vanara Sena",
+    "clan": "Vanara Sena",
+    "image": "angad.jpeg",
+    "description": "Angada, son of Vali, brave Vanara warrior and loyal ally of Ram.",
+    "detailedInfo": [
+      "Son of Vali, nephew of Sugriva.",
+      "Messenger and warrior in Ram's army.",
+      "Leads attacks against Rakshasas.",
+      "Symbolizes courage, loyalty, and honor."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Jambhavan",
+    "role": "Elder of Vanara Sena",
+    "clan": "Vanara Sena",
+    "image": "jambhavan.jpeg",
+    "description": "Jambhavan, wise elder of Vanara Sena, advises Ram and allies.",
+    "detailedInfo": [
+      "Ancient Vanara sage, counselor to Sugriva.",
+      "Mentors Hanuman and army.",
+      "Provides strategy and wisdom during war.",
+      "Embodies knowledge and foresight."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Jatayu",
+    "role": "Vulture King, Ram's ally",
+    "clan": "Allies",
+    "image": "jatayu.jpeg",
+    "description": "Jatayu, the noble vulture, tries to rescue Sita from Ravana.",
+    "detailedInfo": [
+      "Vulture king, loyal to Ram and Ayodhya.",
+      "Fights Ravana to save Sita.",
+      "Suffers mortal injury while protecting her.",
+      "Symbolizes courage and sacrifice."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ravana",
+    "role": "King of Lanka",
+    "clan": "Rakshasa Clan",
+    "image": "ravana.jpeg",
+    "description": "Ravana, mighty king of Lanka, abducts Sita, formidable but arrogant.",
+    "detailedInfo": [
+      "Ten-headed king of Lanka, master of Vedas.",
+      "Abducts Sita, leading to the war with Ram.",
+      "Powerful warrior with magical abilities.",
+      "Known for pride, intelligence, and tyranny."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Mandodari",
+    "role": "Ravana's Wife",
+    "clan": "Rakshasa Clan",
+    "image": "mandodari.jpeg",
+    "description": "Mandodari, wise and virtuous queen of Lanka, counsels Ravana.",
+    "detailedInfo": [
+      "Queen of Lanka, respected for wisdom and compassion.",
+      "Advises Ravana against abducting Sita.",
+      "Supports Lanka’s administration and morals.",
+      "Symbol of reason and virtue amidst chaos."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Trijata",
+    "role": "Rakshasa Loyalist to Sita",
+    "clan": "Rakshasa Clan",
+    "image": "trijata.jpeg",
+    "description": "Trijata, loyal and kind, protects Sita during her captivity.",
+    "detailedInfo": [
+      "Rakshasa female, devoted to Sita's well-being.",
+      "Warns Sita of Ravana’s schemes.",
+      "Offers comfort and guidance during captivity.",
+      "Represents loyalty and compassion."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Vibhishana",
+    "role": "Brother of Ravana",
+    "clan": "Rakshasa Clan",
+    "image": "vibhishan.jpeg",
+    "description": "Vibhishana, righteous brother of Ravana, eventually joins Ram.",
+    "detailedInfo": [
+      "Younger brother of Ravana, virtuous and wise.",
+      "Advises Ravana to return Sita to Ram.",
+      "Defects to Ram’s side to uphold dharma.",
+      "Becomes king of Lanka after Ravana's defeat."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Kumbhakarna",
+    "role": "Giant Brother of Ravana",
+    "clan": "Rakshasa Clan",
+    "image": "kumbhakaran.jpeg",
+    "description": "Kumbhakarna, colossal brother of Ravana, known for his deep slumber and strength.",
+    "detailedInfo": [
+      "Brother of Ravana, enormous in size and strength.",
+      "Famous for long periods of sleep and immense power.",
+      "Fights Ram's army during Lanka war.",
+      "Represents loyalty to family and fearsome might."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Shurpanakha",
+    "role": "Sister of Ravana",
+    "clan": "Rakshasa Clan",
+    "image": "shurpankaha.jpeg",
+    "description": "Shurpanakha, cunning sister of Ravana, plays a role in Sita's abduction.",
+    "detailedInfo": [
+      "Sister of Ravana, known for trickery and desire.",
+      "Attempts to seduce Ram and Lakshman.",
+      "Her humiliation triggers the abduction of Sita.",
+      "Catalyst in Ramayana events, cunning and bold."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Marich",
+    "role": "Rakshasa, ally of Ravana",
+    "clan": "Rakshasa Clan",
+    "image": "marich.jpeg",
+    "description": "Marich, deceitful Rakshasa, helps Ravana in his schemes.",
+    "detailedInfo": [
+      "Skilled Rakshasa warrior and sorcerer.",
+      "Transforms into golden deer to lure Sita.",
+      "Works as agent of Ravana's plots.",
+      "Embodies cunning and deception."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Indrajeet",
+    "role": "Son of Ravana",
+    "clan": "Rakshasa Clan",
+    "image": "indrajeet.jpeg",
+    "description": "Indrajeet, Ravana’s powerful son, skilled in combat and illusions.",
+    "detailedInfo": [
+      "Son of Ravana and Mandodari, mighty warrior.",
+      "Defeats Ram and Lakshman in battle temporarily.",
+      "Uses illusion and weapon mastery in war.",
+      "Represents pride, power, and devotion to Lanka."
+    ]
+  }
+]
