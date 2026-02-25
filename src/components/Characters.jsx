@@ -113,9 +113,7 @@ const [error, setError] = useState(null);
 
   const cardsPerPage = 4;
 
-  // useEffect(() => {
-  //   setCharacters(charactersData);
-  // }, []);
+  
 useEffect(() => {
   setLoading(true);
 
@@ -171,12 +169,7 @@ if (error) {
               }`}
               onClick={() => toggleCard(character)}
             >
-              {/* <CharacterCard
-                name={character.name}
-                role={character.role}
-                image={characterImages[character.image]}
-                clan={character.clan}
-              /> */}
+              
 <CharacterCard
   name={character.name}
   role={character.role}
@@ -184,27 +177,7 @@ if (error) {
   clan={character.clan}
   isExpanded={isExpanded}
 />
-              {/* {isExpanded && (
-                <div className="card-overlay">
-                  <div className="card-description">
-                    <h3>{character.name}</h3>
-                    <p>{character.description}</p>
-                    <ul>
-                      {character.detailedInfo.map((info, idx) => (
-                        <li key={idx}>{info}</li>
-                      ))}
-                    </ul>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        toggleCard(character);
-                      }}
-                    >
-                      Close
-                    </button>
-                  </div>
-                </div>
-              )} */}
+              
 
               {isExpanded && (
   <>

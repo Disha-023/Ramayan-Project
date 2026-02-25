@@ -1,8 +1,8 @@
 body {
   margin: 0;
   font-family: serif;
-  background-color: #fdf6e3; /* soft cream */
-  color: #4b2e2e; /* deep brown */
+  background-color: #fdf6e3; 
+  color: #4b2e2e; 
   text-align: center;
 }
 
@@ -13,18 +13,18 @@ body {
 h1 {
   font-size: 52px;
   margin-bottom: 10px;
-  color: #8b0000; /* maroon */
+  color: #8b0000; 
 }
 
 p {
   font-size: 18px;
-  color: #6b4226; /* sandalwood brown */
+  color: #6b4226; 
 }
 
 .header {
   padding: 20px;
-  background-color: #f5deb3; /* soft wheat */
-  border-bottom: 2px solid #d4af37; /* gold border */
+  background-color: #f5deb3; 
+  border-bottom: 2px solid #d4af37; 
 }
 
 .header h2 {
@@ -146,11 +146,9 @@ p {
   height: 91%;
   object-fit: cover;
   display: block;
-   /* transition: transform 0.4s ease; */
+  
 }
-/* .character-card:hover img {
-  transform: scale(1.1);
-} */
+
 .character-card h3 {
   margin: 15px 0 5px;
   color: #8b0000;
@@ -161,50 +159,50 @@ p {
   color: #6b4226;
 }
 
-/* Clan-based card colors */
+
 .character-card.Suryavanshi {
   border: 2px solid gold;
 }
 
 .character-card.Mithila-Royalty {
-  border: 2px solid #ffb6c1; /* soft pink */
+  border: 2px solid #ffb6c1; 
 }
 
 .character-card.Vanara-Sena {
-  border: 2px solid #228b22; /* forest green */
+  border: 2px solid #228b22; 
 }
 
 .character-card.Rakshasa-Clan {
-  border: 2px solid #8b0000; /* dark maroon */
+  border: 2px solid #8b0000; 
 }
 
 .pagination {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 20px; /* a bit down from the cards */
-  gap: 8px; /* space between buttons */
+  margin-top: 20px; 
+  gap: 8px; 
 }
 
 .pagination button {
   border: none;
   padding: 8px 12px;
-  border-radius: 50%; /* round buttons */
+  border-radius: 50%;
   cursor: pointer;
-  background-color: #f0f0f0; /* default color */
+  background-color: #f0f0f0; 
   color: #333;
   font-weight: bold;
   transition: all 0.2s ease;
 }
 
 .pagination button:hover:not(:disabled) {
-  background-color: #ff9800; /* highlight color on hover */
+  background-color: #ff9800; 
   color: white;
-  transform: scale(1.1); /* subtle pop effect */
+  transform: scale(1.1); 
 }
 
 .pagination button.active {
-  background-color: #ff5722; /* active page color */
+  background-color: #ff5722; 
   color: white;
   transform: scale(1.2);
 }
@@ -223,9 +221,9 @@ p {
 }
 
 .characters .pagination button {
-  background-color: #f0f0f0; /* light gray */
+  background-color: #f0f0f0; 
   border: none;
-  border-radius: 50%; /* round buttons */
+  border-radius: 50%; 
   width: 40px;
   height: 40px;
   cursor: pointer;
@@ -234,12 +232,12 @@ p {
 }
 
 .characters .pagination button:hover:not(:disabled) {
-  background-color: #ffd700; /* gold on hover */
+  background-color: #ffd700; 
   transform: scale(1.1);
 }
 
 .characters .pagination button.active {
-  background-color: #ff4500; /* active page color */
+  background-color: #ff4500; 
   color: white;
 }
 
@@ -249,7 +247,7 @@ p {
 }
 
 .characters .pagination button.arrow {
-  background-color: #87ceeb; /* blue for arrows */
+  background-color: #87ceeb; 
   color: white;
 }
 
@@ -268,7 +266,7 @@ p {
 }
 
 .character-card-wrapper.expanded {
-  position: fixed; /* bring to center */
+  position: fixed; 
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
@@ -292,8 +290,8 @@ p {
   margin-top: 10px;
   padding: 8px 16px;
   border: none;
-  border-radius: 20px;      /* rounded */
-  background-color: #ff6b6b; /* nice red/pink */
+  border-radius: 20px;      
+  background-color: #ff6b6b; 
   color: white;
   cursor: pointer;
   font-weight: bold;
@@ -301,7 +299,7 @@ p {
 }
 
 .card-description button:hover {
-  background-color: #ff4b4b; /* slightly darker on hover */
+  background-color: #ff4b4b; 
   transform: scale(1.05);
 }
 
@@ -387,7 +385,7 @@ p {
 }
 
 .character-card p {
-  display: none; /* hide role and clan on front */
+  display: none; 
 }
 
 .petal-container {

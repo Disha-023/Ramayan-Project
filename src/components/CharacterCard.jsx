@@ -1,37 +1,17 @@
 
 
-// function CharacterCard({ name, role, image, clan }) {
-//   return (
-//     <div
-//       className={`character-card 
-//         ${clan.replace(/\s+/g, "-")}
-//         ${name === "Sita" ? "Sita-Divine" : ""}
-//         ${name === "Jatayu" ? "Jatayu-Heroic" : ""}
-//       `}
-//     >
-//       <img src={image} alt={name} />
-//       <h3>{name}</h3>
-//       <p>{role}</p>
-//       <p className="clan">{clan}</p>
-//     </div>
-//   );
-// }
-
-// export default CharacterCard;
 function CharacterCard({ name, role, image, clan, isExpanded }) {
-  const petalCount = 25; // 🔥 increase for more petals
-
+  const petalCount = 25; //to increase or decrease petals
   return (
     <div
       className={`character-card 
         ${clan.replace(/\s+/g, "-")}
-        ${name === "Sita" ? "Sita-Divine" : ""}
-        ${name === "Jatayu" ? "Jatayu-Heroic" : ""}
+      
       `}
     >
       <img src={image} alt={name} />
 
-      {/* 🌼 Heavy Petal Shower */}
+      {/*  Heavy Petal Shower */}
       {name === "Ram" && isExpanded && (
         <div className="ram-petals">
           {Array.from({ length: petalCount }).map((_, i) => (
